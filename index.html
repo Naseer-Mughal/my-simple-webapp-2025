@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extreme Business Solutions - Accounting, Bookkeeping & Taxation</title>
+    <!--
+      Load Tailwind CSS via CDN for styling.
+      This provides a powerful set of utility classes for a clean, responsive design.
+    -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--
+      Add custom styles to set a professional font and ensure a smooth look.
+    -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc; /* Light gray background */
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- Header and Navigation -->
+    <header class="bg-white shadow-sm p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-900">Extreme Business Solutions</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#services" class="text-gray-600 hover:text-blue-600 transition-colors">Services</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-600 transition-colors">About Us</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main content area -->
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="bg-blue-600 text-white py-20 px-4 md:px-0">
+            <div class="container mx-auto text-center">
+                <h2 class="text-4xl md:text-6xl font-bold mb-4">Your Financial Success, Our Expertise</h2>
+                <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+                    Extreme Business Solutions provides comprehensive accounting, bookkeeping, and taxation services to help you navigate the complexities of business finance with confidence.
+                </p>
+                <a href="#contact" class="bg-white text-blue-600 font-bold py-3 px-6 rounded-full shadow-lg hover:bg-gray-100 transition-colors">
+                    Get a Free Consultation
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 px-4 md:px-0">
+            <div class="container mx-auto">
+                <h3 class="text-3xl font-bold text-center text-gray-900 mb-12">Our Services</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- Service Card 1: Accounting -->
+                    <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="text-blue-600 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm-2-7V7h2v2h-2z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-center text-gray-900 mb-2">Accounting</h4>
+                        <p class="text-gray-600 text-center">
+                            Accurate and timely financial reporting to give you a clear picture of your business's health.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 2: Bookkeeping -->
+                    <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="text-blue-600 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 16H7V5h12v14z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-center text-gray-900 mb-2">Bookkeeping</h4>
+                        <p class="text-gray-600 text-center">
+                            Meticulous record-keeping to manage your daily transactions and financial data effortlessly.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 3: Taxation -->
+                    <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <div class="text-blue-600 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 6h2v2h-2V7zm0 4h2v6h-2v-6z"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-center text-gray-900 mb-2">Taxation</h4>
+                        <p class="text-gray-600 text-center">
+                            Strategic tax planning and preparation to minimize liabilities and ensure full compliance.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="bg-gray-100 py-16 px-4 md:px-0">
+            <div class="container mx-auto">
+                <h3 class="text-3xl font-bold text-center text-gray-900 mb-8">About Us</h3>
+                <p class="text-lg text-gray-700 max-w-3xl mx-auto text-center">
+                    At Extreme Business Solutions, we are dedicated to providing exceptional financial services that empower businesses to thrive. With a team of experienced professionals, we offer personalized strategies and reliable support to meet your unique financial needs.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 px-4 md:px-0">
+            <div class="container mx-auto">
+                <h3 class="text-3xl font-bold text-center text-gray-900 mb-8">Contact Us</h3>
+                <div class="max-w-xl mx-auto bg-white p-8 rounded-lg shadow-md">
+                    <form>
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 px-4 rounded-md hover:bg-blue-700 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-4 md:px-0 mt-8">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2025 Extreme Business Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
